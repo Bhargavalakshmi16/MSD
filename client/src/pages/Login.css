@@ -1,0 +1,67 @@
+/* src/pages/Login.css - Updated for Modern Look */
+.auth-container {
+    max-width: 450px;
+    margin: 100px auto 30px;
+    /* Pushed down from fixed header */
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    /* Rounded corners */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.auth-container h2 {
+    color: #4CAF50;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.auth-form input,
+.auth-form select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.auth-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.auth-form button:hover {
+    background-color: #45a049;
+    transform: translateY(-1px);
+}
+
+.toggle-link {
+    margin-top: 20px;
+    color: #2196F3;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.message {
+    color: #ff6b6b;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.admin-note {
+    font-size: 0.85em;
+    color: #777;
+    margin-top: 10px;
+}

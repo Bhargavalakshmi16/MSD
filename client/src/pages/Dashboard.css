@@ -1,0 +1,169 @@
+/* src/pages/Dashboard.css */
+/* Updated for clean, modern look, tabbed navigation, and fixed color schemes */
+
+/* --- Base Dashboard Container --- */
+.dashboard {
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard h2 {
+    color: #004d40;
+    /* Darker green */
+    margin-top: 0;
+    font-weight: 700;
+}
+
+.dashboard-content-single {
+    padding-top: 20px;
+}
+
+/* --- Role Background Colors (for visual identification) --- */
+.donor-bg {
+    background-color: #e8f5e9;
+    border-left: 5px solid #4CAF50;
+}
+
+/* Green */
+.volunteer-bg {
+    background-color: #fff3e0;
+    border-left: 5px solid #FF9800;
+}
+
+/* Orange */
+.checker-bg {
+    background-color: #e1f5fe;
+    border-left: 5px solid #2196F3;
+}
+
+/* Blue */
+.admin-bg {
+    background-color: #fce4ec;
+    border-left: 5px solid #E91E63;
+}
+
+/* Pink/Red */
+.organization-bg {
+    background-color: #ede7f6;
+    border-left: 5px solid #673AB7;
+}
+
+/* Purple (NGO) */
+
+/* --- Tab Navigation Styling --- */
+.tabs-navigation {
+    display: flex;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.tabs-navigation .tab {
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #555;
+    transition: color 0.3s, border-bottom 0.3s;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    /* To overlap the main border */
+}
+
+.tabs-navigation .tab.active {
+    color: #004d40;
+    /* Darker text for active tab */
+    border-bottom: 2px solid #4CAF50;
+}
+
+.tabs-navigation .tab:hover:not(.active) {
+    color: #000;
+}
+
+/* --- Section Styling (Content Boxes) --- */
+.section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.section h3 {
+    color: #004d40;
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #eee;
+}
+
+/* --- Forms --- */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-grid .full-width {
+    grid-column: span 2;
+}
+
+.form-grid input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* --- Tables and Lists --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th,
+table td {
+    border: 1px solid #eee;
+    padding: 10px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+table th {
+    background-color: #f7f7f7;
+    font-weight: 600;
+}
+
+.message {
+    font-weight: 500;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+/* Inspection Cards */
+.inspection-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+.action-buttons button {
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+        /* Stack form inputs on mobile */
+    }
+
+    .form-grid .full-width {
+        grid-column: span 1;
+    }
+}
